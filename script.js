@@ -1,0 +1,1 @@
+alert('tout est ok!');

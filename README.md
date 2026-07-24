@@ -7,4 +7,4 @@ Après avoir suivi et terminé avec succès ce cours, l'apprenant sera en mesure
     
     
 Author : Nico BOMOLO
-Formation Javascript : 2026
+Formation Javascript : jully 2026
