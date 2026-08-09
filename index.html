@@ -1,14 +1,72 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_/">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Exercice Panier Ecommerce Formation Js Juillet 2026</title>
+    <title>Sansa — Boutique en ligne</title>
 </head>
 <body>
-    <h1>Création d'un petit Panier Ecommerce, Formation JS juillet 2026!</h1>
-    
+    <div class="contenair">
+        <header>
+            <nav class="navbar">
+                <a href="#" class="logoLink">San<span class="logo">sa</span></a>
+                <ul class="navbarList">
+                    <li><a href="#">Accueil</a></li>
+                    <li><a href="#">Produits</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">À propos</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+                <ul class="navbarIcon">
+                    <li><a href="#search"><span class="material-symbols-outlined">search</span></a></li>
+                    <li><a href="#"><span class="material-symbols-outlined">favorite</span></a></li>
+                    <li><a href="#"><span class="material-symbols-outlined panier">shopping_cart<span class="icon"></span></span></a></li>
+                    <li><a href="#"><span class="material-symbols-outlined">account_circle</span></a></li>
+                </ul>
+            </nav>
+
+        </header>
+        <p class="HomeProduit">Accueil <span>/</span> Produits</p>
+        <div class="allproduct">
+            <p>Découvrez notre sélection</p>
+            <div class="searchBar">
+                <input type="search" placeholder="Rechercher un produit" maxlength="100" class="searchProduct" aria-label="Rechercher un produit" id="search">
+                <button class="BtnFound">Rechercher</button>
+            </div>
+        </div>
+        <ul class="listFlex">
+            <li><a href="#">Vêtements</a></li>
+            <li><a href="#">Chaussures</a></li>
+            <li><a href="#">Chapeaux</a></li>
+            <li><a href="#">Soins</a></li>
+            <li><a href="#">Électronique</a></li>
+            <li><a href="#">Art</a></li>
+            <li><a href="#">Livres</a></li>
+        </ul>
+        <p class="BestSell">Meilleures ventes</p>
+        <!-- juste en bas, sera le coded généré pas Js pour afficher les différents produits -->
+         <div class="gallery">
+         </div>
+
+         <!-- Fenêtre affichée après une recherche -->
+         <section class="searchModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="searchModalTitle">
+            <div class="searchModalContent">
+                <button class="closeSearchModal" type="button" aria-label="Fermer les résultats">&times;</button>
+                <h2 id="searchModalTitle">Résultats de recherche</h2>
+                <div class="searchResults"></div>
+            </div>
+         </section>
+         <footer>
+            <a href="#" class="logoLink">San<span class="logo">sa</span></a>
+            <p>Des produits choisis avec soin, simplement.</p>
+            <small>© 2026 Sansa. Tous droits réservés.</small>
+         </footer>
+
+
+    </div> 
 </body>
 <script src="script.js"></script>
 </html>
